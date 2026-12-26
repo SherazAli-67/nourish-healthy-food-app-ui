@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nourish_healthy_food_app_ui/constants/string_const.dart';
-import 'package:nourish_healthy_food_app_ui/presentation/screens/onboarding_screen.dart';
 import 'package:nourish_healthy_food_app_ui/routing/router.dart';
 
 void main() {
@@ -16,6 +15,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp.router(
       title: StringConst.appTitle,
       theme: ThemeData(
+        fontFamily: StringConst.appFontFamily
       ),
       routerConfig: router,
       builder: (ctx, child) => child!,
